@@ -1,0 +1,6 @@
+{
+  "name": "KinoCut Studio",
+  "description": "Precision browser video editor with multi-track timeline, keyframed local blur masking, audio waveforms, and WebCodecs MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
